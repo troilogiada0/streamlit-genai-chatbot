@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 import streamlit as st
 from langchain_groq import ChatGroq
 
-load_dotenv(".env") # ti prende l'api key (stessa cosa di os.environ)
+load_dotenv(".env") 
 
 #streamlit per setup
 st.set_page_config(
